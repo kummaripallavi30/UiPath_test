@@ -1,0 +1,83 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "6c8a95fe-0bf5-4dc9-e879-08dec6ee4f70",
+  "Projects": [
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Auditor agent (UiPath)/project.uiproj",
+      "Id": "57820b78-bd81-44b7-83e7-7327b0046b70"
+    },
+    {
+      "Type": "WebApp",
+      "ProjectRelativePath": "Claim App Task/project.uiproj",
+      "Id": "90257e08-c7a3-429f-9853-2933c445caca"
+    },
+    {
+      "Type": "Api",
+      "ProjectRelativePath": "Generate audit report/project.uiproj",
+      "Id": "09cf3b26-af82-4d1c-9f69-babf3b557eed"
+    },
+    {
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "Settlement process/project.uiproj",
+      "Id": "662ad4f6-e57a-44c5-a35f-a24027b5ef2f"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Anomaly agent (Snowflake)/project.uiproj",
+      "Id": "91b77cf3-45fc-4a9b-be72-5284133e5d1c"
+    },
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "Claim packet creation/project.uiproj",
+      "Id": "fb3c98f2-ab49-4332-9d88-37b50ed8846f"
+    },
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "Incident reports Robot/project.uiproj",
+      "Id": "c0416ef3-b463-4543-9025-816c5468bacf"
+    },
+    {
+      "Type": "Api",
+      "ProjectRelativePath": "Lookup policy & historical claims/project.uiproj",
+      "Id": "e6bc3f33-06db-4d34-87af-f2156a38cc3b"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Comms Agent/project.uiproj",
+      "Id": "6bd95a95-edf2-4c1d-a241-0d65ff29a0eb"
+    },
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "Book appraisal/project.uiproj",
+      "Id": "e847013c-6ca8-4d0a-8b80-f288ad619104"
+    },
+    {
+      "Type": "Api",
+      "ProjectRelativePath": "Gather quotes/project.uiproj",
+      "Id": "5a5ff292-6495-4bd2-a848-34bd7bd60fa3"
+    },
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "Extract claim details - IXP/project.uiproj",
+      "Id": "aa5ce038-3b07-4d9c-9aa1-0dc03b726fff"
+    },
+    {
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "Coverage check/project.uiproj",
+      "Id": "d2fa8a24-31ee-48c4-ae31-d102c82deee0"
+    },
+    {
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "Fulfilment process/project.uiproj",
+      "Id": "e745852f-57be-41d5-89cf-c8a09d685a99"
+    },
+    {
+      "Type": "CaseManagement",
+      "ProjectRelativePath": "HO-5 claim type/project.uiproj",
+      "Id": "ddea93f4-bf0f-4fa7-a2f4-3be024abdd35"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}

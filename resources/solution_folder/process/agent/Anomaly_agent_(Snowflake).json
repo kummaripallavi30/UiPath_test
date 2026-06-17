@@ -1,0 +1,55 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Anomaly agent (Snowflake)",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "91b77cf3-45fc-4a9b-be72-5284133e5d1c",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Anomaly agent (Snowflake)",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "entryPointUniqueId": null,
+      "inputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": null,
+      "type": "Agent",
+      "name": "Anomaly agent (Snowflake)",
+      "description": null,
+      "package": {
+        "key": "09b4423d-dfee-4213-833e-eb5ee16986fe"
+      },
+      "packageName": "_Fusion_.Property.insurance.claims.agent.Anomaly.agent._Snowflake_",
+      "packageVersion": null,
+      "entryPointName": null,
+      "inputArguments": "{}",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "agentMemory": false,
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": null,
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "fd176f49-67a4-4da7-bb1c-4a54f26c0417"
+  }
+}

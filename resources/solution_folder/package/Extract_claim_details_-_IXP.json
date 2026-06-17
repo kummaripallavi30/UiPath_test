@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Extract claim details - IXP",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "aa5ce038-3b07-4d9c-9aa1-0dc03b726fff",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Extract claim details - IXP",
+      "description": null
+    },
+    "locks": [],
+    "key": "9a6b657e-94f1-4b7d-bd54-66f3161e00dd"
+  }
+}

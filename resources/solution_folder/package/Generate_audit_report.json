@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Generate audit report",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "09cf3b26-af82-4d1c-9f69-babf3b557eed",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Generate audit report",
+      "description": null
+    },
+    "locks": [],
+    "key": "585c1b08-ead1-4c23-ab8c-ef2101994974"
+  }
+}

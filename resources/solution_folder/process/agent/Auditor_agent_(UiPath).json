@@ -1,0 +1,55 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Auditor agent (UiPath)",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "57820b78-bd81-44b7-83e7-7327b0046b70",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Auditor agent (UiPath)",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "entryPointUniqueId": null,
+      "inputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": null,
+      "type": "Agent",
+      "name": "Auditor agent (UiPath)",
+      "description": null,
+      "package": {
+        "key": "a31954f2-c3f6-422e-868d-2025b6fd23cf"
+      },
+      "packageName": "_Fusion_.Property.insurance.claims.agent.Auditor.agent._UiPath_",
+      "packageVersion": null,
+      "entryPointName": null,
+      "inputArguments": "{}",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "agentMemory": false,
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": null,
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "93c723e8-b69b-4827-bf4e-7a609605b6c2"
+  }
+}

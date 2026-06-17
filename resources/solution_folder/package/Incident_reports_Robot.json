@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Incident reports Robot",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "c0416ef3-b463-4543-9025-816c5468bacf",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Incident reports Robot",
+      "description": null
+    },
+    "locks": [],
+    "key": "82b1fae2-7405-4d7f-b8fc-6f8037f494b7"
+  }
+}

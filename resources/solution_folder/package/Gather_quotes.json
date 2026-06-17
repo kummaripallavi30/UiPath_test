@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Gather quotes",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "5a5ff292-6495-4bd2-a848-34bd7bd60fa3",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Gather quotes",
+      "description": null
+    },
+    "locks": [],
+    "key": "a4353352-7727-4e1c-9daa-28552c0d54ff"
+  }
+}

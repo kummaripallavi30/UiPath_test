@@ -1,0 +1,266 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "resource": "process",
+      "key": "Extract claim details - IXP",
+      "id": "processExtract claim details - IXP",
+      "value": {
+        "name": {
+          "defaultValue": "Extract claim details - IXP",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Extract claim details - IXP",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Lookup policy & historical claims",
+      "id": "processLookup policy & historical claims",
+      "value": {
+        "name": {
+          "defaultValue": "Lookup policy & historical claims",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Lookup policy & historical claims",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Api"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Incident reports Robot",
+      "id": "processIncident reports Robot",
+      "value": {
+        "name": {
+          "defaultValue": "Incident reports Robot",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Incident reports Robot",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Anomaly agent (Snowflake)",
+      "id": "processAnomaly agent (Snowflake)",
+      "value": {
+        "name": {
+          "defaultValue": "Anomaly agent (Snowflake)",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Anomaly agent (Snowflake)",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Coverage check",
+      "id": "processCoverage check",
+      "value": {
+        "name": {
+          "defaultValue": "Coverage check",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Coverage check",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "ProcessOrchestration"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Book appraisal",
+      "id": "processBook appraisal",
+      "value": {
+        "name": {
+          "defaultValue": "Book appraisal",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Book appraisal",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Gather quotes",
+      "id": "processGather quotes",
+      "value": {
+        "name": {
+          "defaultValue": "Gather quotes",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Gather quotes",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Api"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Auditor agent (UiPath)",
+      "id": "processAuditor agent (UiPath)",
+      "value": {
+        "name": {
+          "defaultValue": "Auditor agent (UiPath)",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Auditor agent (UiPath)",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "app",
+      "key": "Claim App Task",
+      "id": "appClaim App Task",
+      "value": {
+        "name": {
+          "defaultValue": "Claim App Task",
+          "isExpression": false,
+          "displayName": "App name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Claim officer verification",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Fulfilment process",
+      "id": "processFulfilment process",
+      "value": {
+        "name": {
+          "defaultValue": "Fulfilment process",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Fulfilment process",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "ProcessOrchestration"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Settlement process",
+      "id": "processSettlement process",
+      "value": {
+        "name": {
+          "defaultValue": "Settlement process",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Settlement process",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "ProcessOrchestration"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Comms Agent",
+      "id": "processComms Agent",
+      "value": {
+        "name": {
+          "defaultValue": "Comms Agent",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Comms Agent (LangChain)",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Agent"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Claim packet creation",
+      "id": "processClaim packet creation",
+      "value": {
+        "name": {
+          "defaultValue": "Claim packet creation",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Claim packet creation",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true"
+      }
+    },
+    {
+      "resource": "process",
+      "key": "Generate audit report",
+      "id": "processGenerate audit report",
+      "value": {
+        "name": {
+          "defaultValue": "Generate audit report",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "ActivityName": "Generate audit report",
+        "BindingsVersion": "2.2",
+        "DisplayLabel": "name",
+        "SolutionsSupport": "true",
+        "subType": "Api"
+      }
+    }
+  ]
+}

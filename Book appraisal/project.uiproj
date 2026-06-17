@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Process",
+  "Name": "Book appraisal",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

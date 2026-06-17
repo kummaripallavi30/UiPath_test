@@ -1,0 +1,54 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Lookup policy \u0026 historical claims",
+    "kind": "process",
+    "type": "api",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "e6bc3f33-06db-4d34-87af-f2156a38cc3b",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Lookup policy \u0026 historical claims",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "entryPointUniqueId": null,
+      "inputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": null,
+      "type": "Api",
+      "name": "Lookup policy \u0026 historical claims",
+      "description": null,
+      "package": {
+        "key": "98eae4a8-4789-4cdd-aa9c-9b4c5d484ac3"
+      },
+      "packageName": "_Fusion_.Property.insurance.claims.api.Lookup.policy._.historical.claims",
+      "packageVersion": null,
+      "entryPointName": null,
+      "inputArguments": "{}",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": null,
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "a7d936d7-62e6-4fc5-86ba-00dd80ee657a"
+  }
+}

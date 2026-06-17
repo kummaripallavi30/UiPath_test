@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Claim packet creation",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "fb3c98f2-ab49-4332-9d88-37b50ed8846f",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Claim packet creation",
+      "description": null
+    },
+    "locks": [],
+    "key": "d3de8c21-c1be-4e9e-9359-3dedefec0d7f"
+  }
+}

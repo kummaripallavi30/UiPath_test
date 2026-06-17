@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "HO-5 claim type",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "ddea93f4-bf0f-4fa7-a2f4-3be024abdd35",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "HO-5 claim type",
+      "description": null
+    },
+    "locks": [],
+    "key": "6dd2b5fa-0a6d-46aa-b57d-a567699d1ed1"
+  }
+}

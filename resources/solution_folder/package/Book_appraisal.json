@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Book appraisal",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "e847013c-6ca8-4d0a-8b80-f288ad619104",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Book appraisal",
+      "description": null
+    },
+    "locks": [],
+    "key": "5e5d84f1-0049-409a-a806-7a34a1bd6c9a"
+  }
+}

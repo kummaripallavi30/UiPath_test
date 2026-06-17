@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Anomaly agent (Snowflake)",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "91b77cf3-45fc-4a9b-be72-5284133e5d1c",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Anomaly agent (Snowflake)",
+      "description": null
+    },
+    "locks": [],
+    "key": "09b4423d-dfee-4213-833e-eb5ee16986fe"
+  }
+}

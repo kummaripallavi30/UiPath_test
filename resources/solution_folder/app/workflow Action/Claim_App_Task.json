@@ -1,0 +1,44 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Claim App Task",
+    "kind": "app",
+    "type": "workflow Action",
+    "apiVersion": "apps.uipath.com/v1",
+    "projectKey": "90257e08-c7a3-429f-9853-2933c445caca",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Claim App Task",
+        "kind": "appVersion"
+      },
+      {
+        "name": "Claim App Task",
+        "kind": "process"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "Claim App Task",
+      "description": null,
+      "type": "workflow Action",
+      "version": null,
+      "appSystemName": null,
+      "appVersionRef": {
+        "key": "8b56ef9c-84c9-4704-bae7-f98f058ac2cd"
+      },
+      "codeBehindProcess": {
+        "key": "a1bbaf63-01d0-4d72-bccd-8fa6ab204f38"
+      },
+      "actionSchema": null
+    },
+    "locks": [],
+    "key": "b6a1ecf3-4233-42f9-aee3-74a6ddc7cbdf"
+  }
+}

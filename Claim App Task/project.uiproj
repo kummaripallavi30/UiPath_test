@@ -1,0 +1,10 @@
+{
+  "ProjectType": "WebApp",
+  "WebAppSettings": {
+    "AppId": "ID3ce5a5cb6e0a425888675d4642b65ef1",
+    "IsCoreProject": true
+  },
+  "Name": "Claim App Task",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Comms Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "6bd95a95-edf2-4c1d-a241-0d65ff29a0eb",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Comms Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "c99649f0-ffb1-496a-b04a-c8fc8d0a1cf6"
+  }
+}

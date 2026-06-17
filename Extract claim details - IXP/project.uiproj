@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Process",
+  "Name": "Extract claim details - IXP",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

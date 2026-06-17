@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Auditor agent (UiPath)",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "57820b78-bd81-44b7-83e7-7327b0046b70",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Auditor agent (UiPath)",
+      "description": null
+    },
+    "locks": [],
+    "key": "a31954f2-c3f6-422e-868d-2025b6fd23cf"
+  }
+}

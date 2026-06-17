@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Settlement process",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "662ad4f6-e57a-44c5-a35f-a24027b5ef2f",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Settlement process",
+      "description": null
+    },
+    "locks": [],
+    "key": "aa9ed3f3-6500-4973-833a-ef9f66ad199d"
+  }
+}

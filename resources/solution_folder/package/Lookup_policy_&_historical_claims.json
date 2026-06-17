@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Lookup policy \u0026 historical claims",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "e6bc3f33-06db-4d34-87af-f2156a38cc3b",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Lookup policy \u0026 historical claims",
+      "description": null
+    },
+    "locks": [],
+    "key": "98eae4a8-4789-4cdd-aa9c-9b4c5d484ac3"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "ProjectType": "ProcessOrchestration",
+  "Name": "Coverage check",
+  "Description": null,
+  "MainFile": null
+}

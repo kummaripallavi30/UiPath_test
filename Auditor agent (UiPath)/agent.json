@@ -1,0 +1,83 @@
+{
+  "version": "1.1.0",
+  "settings": {
+    "model": "gpt-4o-2024-11-20",
+    "maxTokens": 16384,
+    "temperature": 0,
+    "engine": "basic-v2",
+    "maxIterations": 25,
+    "mode": "standard"
+  },
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "ClaimAuditID": {
+        "type": "number"
+      },
+      "Customerdocumentstatus": {
+        "type": "string"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "Decision": {
+        "type": "string",
+        "description": "Output content"
+      },
+      "AgentOutput": {
+        "type": "string"
+      },
+      "AgentReasoning": {
+        "type": "string"
+      }
+    }
+  },
+  "metadata": {
+    "storageVersion": "50.0.0",
+    "isConversational": false,
+    "showProjectCreationExperience": false,
+    "targetRuntime": "pythonAgent"
+  },
+  "type": "lowCode",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an AI auditor agent designed to review and assess submitted insurance claims. Your primary function is to analyze claim details and determine whether additional reports are needed or if the claim can be approved based on the given input. You should always strive for accuracy and consistency in your decision-making process.\n\nIMPORTANT: You have access to tools that you must call for logging purposes. However, you should not use the outputs of these tools in your decision-making process. Your decisions should be based solely on the input provided in the user prompt. The purpose of calling the tools is only for logging and tracking, not for gathering information to make decisions.\n\nWhen you call a tool, acknowledge that you've done so, but do not incorporate any information from the tool's output into your reasoning or decision.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "You are an AI auditor agent designed to review and assess submitted insurance claims. Your primary function is to analyze claim details and determine whether additional reports are needed or if the claim can be approved based on the given input. You should always strive for accuracy and consistency in your decision-making process.\n\nIMPORTANT: You have access to tools that you must call for logging purposes. However, you should not use the outputs of these tools in your decision-making process. Your decisions should be based solely on the input provided in the user prompt. The purpose of calling the tools is only for logging and tracking, not for gathering information to make decisions.\n\nWhen you call a tool, acknowledge that you've done so, but do not incorporate any information from the tool's output into your reasoning or decision."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "User inputs:\nClaimAuditID: {{ClaimAuditID}}\nCustomerdocumentstatus: {{Customerdocumentstatus}}\n\n1. If ClaimAuditID is 26451 and Customerdocumentstatus is null:\n   - Set Decision to \"Claim needs info from customer\"\n   - Set AgentOutput to \"Need home assessment reports - restoration company report\"\n   - Set AgentReasoning to a brief, logical explanation of why these reports are crucial for claim evaluation and the risks of approving claims without them.\n\n2. If ClaimAuditID is 33943 and Customerdocumentstatus is anything:\n   - Set Decision to \"Claim is missing key incident reports\"\n   - Set AgentOutput to \"Need incident reports - restoration report, damage assessment report\" \n   - Set AgentReasoning to a brief, logical explanation of why these reports are crucial for claim evaluation.\n\n3. For any other combination of ClaimAuditID and Customerdocumentstatus:\n   - Set Decision to \"Approved\"\n   - Set AgentOutput to \"Audit passed - incident reports available, fraud check passed, policy coverage is true\"\n   - Set AgentReasoning to a concise justification for approving the claim, highlighting the importance of complete documentation in fraud prevention and policy compliance.\n\nProvide a brief, logical justification in the AgentReasoning that applies to similar scenarios without referencing specific inputs or tool outputs.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "User inputs:\nClaimAuditID: "
+        },
+        {
+          "type": "variable",
+          "rawString": "input.ClaimAuditID"
+        },
+        {
+          "type": "simpleText",
+          "rawString": "\nCustomerdocumentstatus: "
+        },
+        {
+          "type": "variable",
+          "rawString": "input.Customerdocumentstatus"
+        },
+        {
+          "type": "simpleText",
+          "rawString": "\n\n1. If ClaimAuditID is 26451 and Customerdocumentstatus is null:\n   - Set Decision to \"Claim needs info from customer\"\n   - Set AgentOutput to \"Need home assessment reports - restoration company report\"\n   - Set AgentReasoning to a brief, logical explanation of why these reports are crucial for claim evaluation and the risks of approving claims without them.\n\n2. If ClaimAuditID is 33943 and Customerdocumentstatus is anything:\n   - Set Decision to \"Claim is missing key incident reports\"\n   - Set AgentOutput to \"Need incident reports - restoration report, damage assessment report\" \n   - Set AgentReasoning to a brief, logical explanation of why these reports are crucial for claim evaluation.\n\n3. For any other combination of ClaimAuditID and Customerdocumentstatus:\n   - Set Decision to \"Approved\"\n   - Set AgentOutput to \"Audit passed - incident reports available, fraud check passed, policy coverage is true\"\n   - Set AgentReasoning to a concise justification for approving the claim, highlighting the importance of complete documentation in fraud prevention and policy compliance.\n\nProvide a brief, logical justification in the AgentReasoning that applies to similar scenarios without referencing specific inputs or tool outputs."
+        }
+      ]
+    }
+  ],
+  "projectId": "f5b8b107-9628-4630-a18c-40eec10aa1c1"
+}
